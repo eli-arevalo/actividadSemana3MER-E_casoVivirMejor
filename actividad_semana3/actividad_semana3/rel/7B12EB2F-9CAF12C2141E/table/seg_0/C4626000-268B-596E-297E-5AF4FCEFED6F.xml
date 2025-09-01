@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C4626000-268B-596E-297E-5AF4FCEFED6F" name="CONTRATO">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>39EF5723-426C-5BAE-3BAB-6868239C2A2E</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_contrato" id="9A0DB2ED-3A50-3B96-EBB2-B9816FEF569B">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>F8331BB7-2A42-147A-2225-654FCD8769C7</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_titular_contrato" id="4A7E241C-BCC0-152A-74F3-F0006B30F6E3">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>590DDE64-6174-F5F7-7AE1-8B99164A6CA0</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut_titular_contrato" id="83251ED7-34A2-3992-1A97-5DBFCE9187D5">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>09D7ADE1-19B8-3851-F0F3-84015CACE69F</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="contacto_apoderado" id="3A9110E2-BA48-B061-1D7D-3C2A5AA8DDD6">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>414916E0-C9F1-75BD-BF9B-C3FD6FFD2BD4</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio_contrato" id="926FFD0E-804C-383E-7695-3BD18D5E6963">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>7FB2EF84-28A1-182C-DA47-159C2284A1F3</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_termino_contrato" id="FCC9D106-5D45-FAFB-41BA-026F6EEFFFA0">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>1E6926F3-4AD0-E059-43ED-28105A039091</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_financiamiento" id="732B2477-BE2D-1F4D-B161-28CE69628807">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>D575DAC4-8A16-E25A-B2D7-8CB166FF05F7</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APODERADO_rut" id="66A0385A-6CE7-F2FE-C8E7-11245F063B8E">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>990347A7-881E-52C5-DA00-EAABFC1105F9</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F8048E1E-DFFC-24C7-90A4-228C27DD2259" referredColumn="FC2FC30B-E21E-D893-B746-81F78145F8A2"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1BF960E6-831A-267E-654B-64608E31CB82" name="CONTRATO_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>B20A56C1-F5E6-8EA9-8B71-3ECE7425D8B3</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9A0DB2ED-3A50-3B96-EBB2-B9816FEF569B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B8C41743-E4BE-9BAC-DEC3-995B2F23154A" name="CONTRATO_APODERADO_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>DF6C7DBE-A92D-20C0-D370-DCDBC7DCB044</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="66A0385A-6CE7-F2FE-C8E7-11245F063B8E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

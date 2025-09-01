@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1077051B-65B4-F3C9-116F-8270B33BF56B" name="APODERADO">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>175E40E5-8B93-BA43-B33C-7D562FA87E9F</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="FC2FC30B-E21E-D893-B746-81F78145F8A2">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>CE62E940-1A23-4453-FD6B-FE4A9B0D5567</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5422FD0B-45BD-1234-37AF-CEB22EE9BFC9" referredColumn="CAA1DF4C-A247-0940-2988-D13460973E7A"/>
+</associations>
+</Column>
+<Column name="telefono_contacto" id="C5418BEF-D72D-4C59-51B2-DC3B4B5FD28F">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>531C10CB-8E02-1096-597A-3384C5FDA97C</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="parentesco_con_residente" id="3FF14D84-0242-CEBB-E82E-87557C25F9DE">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>9B7355E5-CF9A-185B-5358-9F7393CFEEA2</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B4174A02-0698-DA72-E90E-00246DBFE93D" name="APODERADO_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>ABFC495A-B3AB-D99F-5283-CEC8D4C7B898</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FC2FC30B-E21E-D893-B746-81F78145F8A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="02F0C46A-683C-7765-0A23-E55FA8C74F7E" name="APODERADO_PERSONA_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>3F27D345-DCAD-39E8-5650-ABED15173112</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FC2FC30B-E21E-D893-B746-81F78145F8A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

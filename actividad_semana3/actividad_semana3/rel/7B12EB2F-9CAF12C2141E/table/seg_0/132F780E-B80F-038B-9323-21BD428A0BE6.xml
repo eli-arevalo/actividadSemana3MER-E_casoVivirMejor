@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="132F780E-B80F-038B-9323-21BD428A0BE6" name="HABITACION">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>9A0B7518-1C46-26D7-1504-7E839D114A80</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numero_habitacion" id="2602F29B-1A0E-F8DD-2DB0-3E19182219B9">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>7C23FF78-ABBD-F0C8-2C6F-4E97B3B4E208</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_habitacion" id="899D8DCC-E15C-15CE-3756-17E2A88318FB">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>687E6406-2A08-6A0F-3D07-A23062C293F1</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado_habitacion" id="91A519DC-9094-3110-840D-F089A9B33335">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>8BBE1C23-C0BD-B2CA-3736-D3FF8929A956</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESIDENCIA_nombre_residencia" id="2436A88F-7A38-C72C-F0AF-83696AEEAFDE">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>96C3210B-22C8-69B9-CB62-1551DC8CBE65</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="036C19A4-A23E-FFA2-22DD-167B2D43B20D" referredColumn="4E339009-50D1-1380-5113-4991B09360DD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0968E3F6-33A7-F834-7890-8F9FD2880F00" name="HABITACION_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>DBAC31AF-FA2D-2922-56A7-C1F88B82B5B1</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2602F29B-1A0E-F8DD-2DB0-3E19182219B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="20FD5360-EFC1-091F-B767-37AB3049E755" name="HABITACION_RESIDENCIA_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<generatorID>E450D6CF-7A4D-DFC2-31F6-A9B45B31064B</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2436A88F-7A38-C72C-F0AF-83696AEEAFDE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

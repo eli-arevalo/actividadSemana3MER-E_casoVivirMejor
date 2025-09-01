@@ -1,0 +1,133 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6350AE74-E860-663F-C612-0AF3B5820E34" name="RESIDENTE">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 17:58:50 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>113620AF-B24A-B711-143A-2176B96ABCCF</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="fecha_nacimiento_residente" id="3AC811D3-7A4F-026E-FFE9-D58FE631ED13">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:02:45 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="autonomia_residente" id="2F45C429-3206-9AB1-612B-2A4737CF73DE">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:07:01 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_residente" id="BA65D437-99AB-8345-C26E-612759E72029">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:07:57 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="habitacion_asignada_residente" id="BB58714D-D3B6-0740-37DF-13EE82C1CD5F">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:19:14 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="residencia_residente" id="40334076-5A36-9A64-389C-E5AF03A41337">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:20:22 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contrato_residente" id="9E8037F2-602A-BC42-241D-163215A14538">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:21:05 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ANEXO_VIGENTE" id="ED5F7422-83E3-D9F5-72F8-0134F70E1ABA">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:21:34 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_habitacion" id="B9B5EA16-DEFB-AF00-62F4-DA98FB0CCCD4">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-31 22:22:41 UTC</createdTime>
+<generatorID>0E3C4960-8E79-CCFD-FE69-00E0B8DF9FF2</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<referedAttribute>7C23FF78-ABBD-F0C8-2C6F-4E97B3B4E208</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4C0E4C78-D4BA-29B3-9961-59C67481B7E5" name="RESIDENTE PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-30 18:02:42 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+</identifier>
+</identifiers>
+</Entity>

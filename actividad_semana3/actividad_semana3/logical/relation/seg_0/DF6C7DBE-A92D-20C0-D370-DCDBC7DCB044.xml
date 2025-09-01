@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="apoderado-contrato" directorySegmentName="seg_0" id="DF6C7DBE-A92D-20C0-D370-DCDBC7DCB044">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 02:32:34 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<sourcePk>ABFC495A-B3AB-D99F-5283-CEC8D4C7B898</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>realizar</nameOnSource>
+<nameOnTarget>es efectuado</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>175E40E5-8B93-BA43-B33C-7D562FA87E9F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>39EF5723-426C-5BAE-3BAB-6868239C2A2E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

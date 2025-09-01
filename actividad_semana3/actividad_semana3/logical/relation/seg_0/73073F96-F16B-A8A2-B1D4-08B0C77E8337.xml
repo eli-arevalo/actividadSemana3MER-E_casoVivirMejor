@@ -1,0 +1,23 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="anexo-residente" directorySegmentName="seg_0" id="73073F96-F16B-A8A2-B1D4-08B0C77E8337">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 02:58:20 UTC</createdTime>
+<comment><![CDATA[Quizá se pregunte, por qué la relación de residente-anexo es de 1:N?, he decidido que sea así ya que un anexo puede llegar a un término y luego el residente irse y al tiempo volver y por ello realizar otro anexo. Pero entiendo que un residente solo puede tener un anexo vigente.]]></comment>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<sourcePk>1DF6C4E3-9E45-FBE8-3984-4F523EA8DF68</sourcePk>
+<targetPk>4C0E4C78-D4BA-29B3-9961-59C67481B7E5</targetPk>
+<identifying>false</identifying>
+<nameOnSource>pertenece</nameOnSource>
+<nameOnTarget>tener</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>FCA8C900-A57C-A11F-CCD7-4BE3EDBBE29D</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>6350AE74-E860-663F-C612-0AF3B5820E34</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="contrato-anexo" directorySegmentName="seg_0" id="EC632A5E-2FC4-7626-94F5-AF8344525949">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-31 22:25:54 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<sourcePk>B20A56C1-F5E6-8EA9-8B71-3ECE7425D8B3</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>contiene</nameOnSource>
+<nameOnTarget>pertenece</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>39EF5723-426C-5BAE-3BAB-6868239C2A2E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>FCA8C900-A57C-A11F-CCD7-4BE3EDBBE29D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

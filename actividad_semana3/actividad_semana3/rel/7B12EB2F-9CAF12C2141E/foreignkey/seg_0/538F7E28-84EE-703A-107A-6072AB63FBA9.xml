@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="538F7E28-84EE-703A-107A-6072AB63FBA9" containerWithKeyObject="85C1568B-5190-AFA9-95D0-4D93DA0CAB49" localFKIndex="CB26098D-F0D8-EE4E-8F42-A10E4BAD8456" name="ANEXO_DE_CONTRATO_RESIDENTE_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-01 03:43:13 UTC</createdTime>
+<comment><![CDATA[Quizá se pregunte, por qué la relación de residente-anexo es de 1:N?, he decidido que sea así ya que un anexo puede llegar a un término y luego el residente irse y al tiempo volver y por ello realizar otro anexo. Pero entiendo que un residente solo puede tener un anexo vigente.]]></comment>
+<generatorID>73073F96-F16B-A8A2-B1D4-08B0C77E8337</generatorID>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<referredTableLongName>RESIDENTE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F5A78C58-67E4-F2C7-1882-13225E1D6A63</referredTableID>
+<keyObject>C10FE196-7DC1-966C-94D6-314C6ADA4E7C</keyObject>
+<referredKeyID>C10FE196-7DC1-966C-94D6-314C6ADA4E7C</referredKeyID>
+<mandatory>true</mandatory>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

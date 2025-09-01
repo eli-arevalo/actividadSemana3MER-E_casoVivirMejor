@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="medico-medico_supervisor" directorySegmentName="seg_0" id="A195D372-1ACC-4BC2-D03C-3601685D2BF2">
+<createdBy>camil</createdBy>
+<createdTime>2025-08-31 22:11:22 UTC</createdTime>
+<ownerDesignName>actividad_semana3</ownerDesignName>
+<engineerTo>
+<item key="7B12EB2F-3452-6FD5-B5F4-9CAF12C2141E" value="true"/>
+</engineerTo>
+<targetPk>F72F2D3C-F665-526B-E470-3315E7CA04FB</targetPk>
+<identifying>false</identifying>
+<nameOnSource>supervisar</nameOnSource>
+<nameOnTarget>supervisado</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F5BEE5FB-E762-075E-C239-9FC396A230DB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F5BEE5FB-E762-075E-C239-9FC396A230DB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
